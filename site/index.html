@@ -64,7 +64,7 @@ header.bar.scrolled .mark{color:var(--ink)}
 
 /* ---------- split hero ---------- */
 .hero{--split:50%;position:relative;height:100svh;min-height:620px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:pointer}
-.layer{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;padding:110px var(--pad) 0;column-gap:calc(var(--pad)*2)}
+.layer{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto;padding:110px var(--pad) 0;column-gap:calc(var(--pad)*2)}
 .layer.light{background:var(--L-bg);color:var(--L-ink)}
 .layer.dark{background:var(--D-bg);color:var(--D-ink);clip-path:inset(0 0 0 var(--split));-webkit-clip-path:inset(0 0 0 var(--split))}
 .hero:not(.dragging) .layer.dark{transition:clip-path .7s var(--ease),-webkit-clip-path .7s var(--ease)}
@@ -105,7 +105,11 @@ html[data-track="backend"] .dark .main,html[data-track="ml"] .light .main{opacit
 .list div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;padding:13px 0;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent);font-size:17px;letter-spacing:-.01em}
 .list span{font:500 14px var(--mono);color:var(--accent);white-space:nowrap}
 
-.giant{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;column-gap:calc(var(--pad)*2);font-size:11vw;font-weight:700;letter-spacing:-.06em;line-height:.88;white-space:nowrap;margin:0 0 1.8vw;pointer-events:none}
+.giant{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;column-gap:calc(var(--pad)*2);font-size:11vw;font-weight:700;letter-spacing:-.06em;line-height:.88;white-space:nowrap;margin:0 0 1.1vw;pointer-events:none}
+.idline{grid-column:1/-1;grid-row:3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;padding:14px 0 18px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;pointer-events:none}
+.idline span{display:flex;align-items:center;gap:10px}
+.avail{width:8px;height:8px;border-radius:50%;background:#22a861;box-shadow:0 0 0 0 rgba(34,168,97,.6);animation:avail 2s infinite}
+@keyframes avail{70%{box-shadow:0 0 0 8px rgba(34,168,97,0)}100%{box-shadow:0 0 0 0 rgba(34,168,97,0)}}
 .giant span:first-child{justify-self:end}
 .dark .giant{color:var(--accent)}
 
@@ -127,9 +131,10 @@ html[data-track="backend"] .dark .main,html[data-track="ml"] .light .main{opacit
   .dark .main{justify-self:start;text-align:left}
   .dark .kicker{justify-content:flex-start}
   .dark .side p{margin-left:0}
-  .extra,.divider,.dark .giant{display:none}
+  .extra,.divider,.dark .giant,.dark .idline{display:none}
+  .idline{order:-1;flex-direction:column;padding:12px 0 0;margin-bottom:32px}
   .main{opacity:1!important}
-  .giant{order:-1;display:block;font-size:14.5vw;margin:0 0 36px}
+  .giant{order:-1;display:block;font-size:14.5vw;margin:0 0 14px}
 }
 
 /* ---------- sections ---------- */
@@ -368,6 +373,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div>
       </div>
       <div class="giant" aria-hidden="true"><span>Ayush</span> <span>Rathod</span></div>
+      <div class="idline"><span>Software engineer · M.S. CS, UMBC · May 2027</span><span><i class="avail"></i>Open to SWE &amp; ML roles · Baltimore, MD</span></div>
     </div>
 
     <!-- dark half: ML -->
@@ -391,6 +397,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         <div class="stackline">XGBoost scoring · simulation, fraud boosted</div>
       </div>
       <div class="giant" aria-hidden="true"><span>Ayush</span> <span>Rathod</span></div>
+      <div class="idline" aria-hidden="true"><span>Software engineer · M.S. CS, UMBC · May 2027</span><span><i class="avail"></i>Open to SWE &amp; ML roles · Baltimore, MD</span></div>
     </div>
 
     <div class="divider" id="divider" role="slider" tabindex="0" aria-label="Switch between backend and machine learning" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Both">
@@ -819,8 +826,9 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         if (k < stock) { ctx.fillStyle = INK; ctx.fillRect(x, y, cell, cell); }
         else { ctx.strokeStyle = 'rgba(20,20,18,.3)'; ctx.strokeRect(x + .5, y + .5, cell - 1, cell - 1); }
       }
-      ctx.font = '500 9px "Geist Mono", monospace'; ctx.fillStyle = 'rgba(20,20,18,.5)';
-      ctx.fillText('REDIS LOCK', gx - 26, lane + 33); ctx.fillText(stock ? 'INVENTORY' : 'SOLD OUT', bx, by + 3 * cell + 2 * gap + 14);
+      ctx.font = '500 11px "Geist Mono", monospace'; ctx.fillStyle = 'rgba(20,20,18,.62)';
+      ctx.textAlign = 'center'; ctx.fillText('REDIS LOCK', gx, lane + 36);
+      ctx.fillText(stock ? 'INVENTORY' : 'SOLD OUT', bx + bw / 2, by + 3 * cell + 2 * gap + 17); ctx.textAlign = 'left';
       for (const d of dots) {
         ctx.globalAlpha = Math.max(0, d.a) * (d.st === 2 ? 0.3 : d.st === 1 ? 1 : 0.7);
         ctx.fillStyle = d.st === 1 ? ACC : INK;
@@ -849,7 +857,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
       ctx.clearRect(0, 0, W, H + 30);
       ctx.strokeStyle = 'rgba(236,232,222,.35)'; ctx.setLineDash([3, 4]);
       ctx.beginPath(); ctx.moveTo(mx, 4); ctx.lineTo(mx, H - 2); ctx.stroke(); ctx.setLineDash([]);
-      ctx.font = '500 9px "Geist Mono", monospace'; ctx.fillStyle = 'rgba(236,232,222,.55)'; ctx.fillText('XGBOOST', mx + 6, 12);
+      ctx.font = '500 11px "Geist Mono", monospace'; ctx.fillStyle = 'rgba(236,232,222,.7)'; ctx.fillText('XGBOOST', mx + 7, 14);
       for (const d of tx) {
         if (!d.done) { ctx.fillStyle = 'rgba(236,232,222,.32)'; ctx.fillRect(d.x, d.y - 4, 14, 8); }
         else if (d.fraud) {
@@ -873,7 +881,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
   const startLoop = () => { if (!loopOn && !reduce) { loopOn = true; last = 0; requestAnimationFrame(frame); } };
   new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; if (heroOn) startLoop(); }).observe(hero);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) startLoop(); });
-  if (reduce) { for (let k = 0; k < 150; k++) { simSale && simSale(1 / 30); simFraud && simFraud(1 / 30); } }
+  for (let k = 0, n = reduce ? 150 : 120; k < n; k++) { simSale && simSale(1 / 30); simFraud && simFraud(1 / 30); }
 
   // ================= DEMO: flash-sale lock =================
   const sleep = ms => new Promise(r => setTimeout(r, ms));
