@@ -333,6 +333,13 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
   .rv{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+.exp ul.pts{margin:0;padding-left:18px;max-width:64ch}
+.exp ul.pts li{margin:0 0 8px}
+.exp .imetrics{display:inline-grid;grid-template-columns:repeat(3,150px);margin:18px 0 14px}
+.exp .stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:2px}
+.exp .stack span{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:4px 9px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.exp .badge{display:inline-block;margin-left:10px;vertical-align:middle}
+@media (max-width:820px){.exp .imetrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -429,7 +436,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
   <section class="block wrap" id="work">
     <div class="sec-head rv">
       <h2>Selected <em class="only-both">work</em><em class="only-b">backend work</em><em class="only-m">ML work</em></h2>
-      <span class="mono" id="count">07 projects</span>
+      <span class="mono" id="count">06 projects</span>
     </div>
 
     <div id="projects">
@@ -583,26 +590,6 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="ml">
-        <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/AI-Powered-Video-Image-Processing" target="_blank" rel="noopener" aria-label="AI Video &amp; Image Processing for Meetings on GitHub"></a>
-          <span class="idx">07</span>
-          <span><span class="ptitle">AI Video &amp; Image Processing for Meetings</span><span class="ptags"><span class="tag">ML</span><span class="tag">Published</span></span></span>
-          <span class="key"><span>IJARSCT</span></span>
-          <span class="date">Nov 2024—May 2025</span>
-          <button class="plus" aria-expanded="false" aria-label="Show details"></button>
-        </div>
-        <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Capstone project, <b>published in IJARSCT</b>. Built a <b>WebRTC</b> meeting system on a <b>Jitsi</b> server with TensorFlow, MySQL, and OCR for real-time background blurring, facial recognition, and document verification.</li>
-            <li>Integrated the <b>YOLO</b> object detection model for fast real-time feature processing, improving meeting security.</li>
-          </ul>
-          <div class="dside">
-            <div class="stack"><span>WebRTC</span><span>Jitsi</span><span>TensorFlow</span><span>YOLO</span><span>OCR</span><span>MySQL</span></div>
-            <a class="paper" href="https://drive.google.com/file/d/18aP2FpoRemWS02syT4uJl3ZNVZIUIUIl/view?usp=sharing" target="_blank" rel="noopener">Read the paper · IJARSCT Vol. 4, Issue 4 &#8599;</a>
-          </div>
-        </div></div></div>
-      </article>
     </div>
 
     <div class="more rv">
@@ -615,9 +602,30 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
     </div>
   </section>
 
+  <!-- ================= INTERNSHIP ================= -->
+  <section class="block wrap" id="internship">
+    <div class="sec-head rv"><h2>Internship</h2><span class="mono">Industry experience</span></div>
+    <div class="exp rv">
+      <div class="when">Sep 2024 — May 2025<br>9 months</div>
+      <div><h3>AI Engineer Intern <span class="tag badge">Capstone</span></h3><div class="org">Physility Labs</div>
+        <ul class="pts">
+          <li>Built a real-time <b>AI proctoring pipeline</b> (up to <b>30 FPS</b>) and integrated it into the company's live <b>Jitsi</b> server, combining YOLOv3 object detection, OpenCV DNN/Dlib face verification, ExtraTrees anti-spoofing, and eye-gaze / lip-movement tracking to flag suspicious behavior.</li>
+          <li>Trained a custom <b>300K-parameter head-pose CNN</b> on 130K images, reaching <b>10.8&deg; MAE</b> and beating Dlib (12.25&deg;) and 3DDFA (19.07&deg;) baselines.</li>
+        </ul>
+        <div class="metrics imetrics">
+          <div class="metric"><div class="v">30<i> FPS</i></div><div class="l">Real-time pipeline</div></div>
+          <div class="metric"><div class="v">10.8<i>&deg; MAE</i></div><div class="l">Head-pose CNN</div></div>
+          <div class="metric"><div class="v">130K</div><div class="l">Training images</div></div>
+        </div>
+        <div class="stack"><span>YOLOv3</span><span>OpenCV DNN</span><span>Dlib</span><span>TensorFlow</span><span>Jitsi</span><span>WebRTC</span></div>
+        <a class="code" href="https://drive.google.com/file/d/18aP2FpoRemWS02syT4uJl3ZNVZIUIUIl/view?usp=sharing" target="_blank" rel="noopener">Read the paper · IJARSCT &#8599;</a></div>
+      <div class="where">Pune, India</div>
+    </div>
+  </section>
+
   <!-- ================= EXPERIENCE ================= -->
   <section class="block wrap" id="experience">
-    <div class="sec-head rv"><h2>Experience</h2><span class="mono">Where I've worked</span></div>
+    <div class="sec-head rv"><h2>Teaching, training &amp; leadership</h2><span class="mono">Where I've worked</span></div>
     <div class="exp rv">
       <div class="when">Aug 2026 — Present</div>
       <div><h3>Graduate Assistant, Discrete Structures</h3><div class="org">University of Maryland, Baltimore County</div>
