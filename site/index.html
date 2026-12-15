@@ -340,6 +340,11 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
 .exp .stack span{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:4px 9px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
 .exp .badge{display:inline-block;margin-left:10px;vertical-align:middle}
 @media (max-width:820px){.exp .imetrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dmain{grid-column:2}
+.dmain ul{max-width:62ch}
+.proj .code{display:inline-block;margin-top:16px;font:500 13px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.proj .code:hover{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:820px){.dmain{grid-column:1}}
 </style>
 </head>
 <body>
@@ -461,7 +466,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
     </div>
 
     <div id="projects">
-      <!-- SIGNPATH: add the GitHub link here when ready (add "has-link" to the class and a cover link like the other cards) -->
+      <!-- SIGNPATH: add a View code link under the bullets when the repo is ready -->
       <article class="proj rv" data-cat="ml">
         <div class="proj-row">
           <span class="idx">01</span>
@@ -487,9 +492,8 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="ml">
+      <article class="proj rv" data-cat="ml">
         <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/rag-doc-QA" target="_blank" rel="noopener" aria-label="Grounded RAG Document Q&amp;A on GitHub"></a>
           <span class="idx">02</span>
           <span><span class="ptitle">Grounded RAG Document Q&amp;A</span><span class="ptags"><span class="tag">ML</span><span class="tag">Live demo</span></span></span>
           <span class="key"><span>60%</span> hit@4</span>
@@ -497,10 +501,13 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Built a <b>citation-grounded</b> QA app over 6 arXiv papers (<b>861 chunks</b>) using local <b>BGE embeddings</b>, <b>FAISS</b> retrieval, and <b>Gemini API</b> answers restricted to retrieved passages. Deployed live on Streamlit Cloud.</li>
-            <li>Tuned embeddings and chunking on a 15-question dev set, then evaluated on <b>30 held-out questions</b>.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Built a <b>citation-grounded</b> QA app over 6 arXiv papers (<b>861 chunks</b>) using local <b>BGE embeddings</b>, <b>FAISS</b> retrieval, and <b>Gemini API</b> answers restricted to retrieved passages. Deployed live on Streamlit Cloud.</li>
+              <li>Tuned embeddings and chunking on a 15-question dev set, then evaluated on <b>30 held-out questions</b>.</li>
+            </ul>
+            <a class="code" href="https://github.com/ayushrathod03/rag-doc-QA" target="_blank" rel="noopener">View code &#8599;</a>
+          </div>
           <div class="dside">
             <div class="metrics">
               <div class="metric"><div class="v">60.0<i>%</i></div><div class="l">Hit Rate@4</div></div>
@@ -514,9 +521,8 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="backend">
+      <article class="proj rv" data-cat="backend">
         <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/Ecommerce-Management-System" target="_blank" rel="noopener" aria-label="High-Concurrency E-Commerce &amp; Flash-Sale Engine on GitHub"></a>
           <span class="idx">03</span>
           <span><span class="ptitle">High-Concurrency E-Commerce &amp; Flash-Sale Engine</span><span class="ptags"><span class="tag">Full-stack</span><span class="tag play">Playable</span></span></span>
           <span class="key"><span>Redis</span> locks</span>
@@ -524,10 +530,13 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Engineered a full-stack storefront using <b>Redis distributed locking</b> and <b>PostgreSQL optimistic locking</b> to prevent inventory overselling under concurrent flash-sale traffic.</li>
-            <li>Built a <b>React/TypeScript</b> frontend on <b>JWT-secured Spring Boot REST APIs</b> with idempotent payment webhooks, containerized with <b>Docker</b>.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Engineered a full-stack storefront using <b>Redis distributed locking</b> and <b>PostgreSQL optimistic locking</b> to prevent inventory overselling under concurrent flash-sale traffic.</li>
+              <li>Built a <b>React/TypeScript</b> frontend on <b>JWT-secured Spring Boot REST APIs</b> with idempotent payment webhooks, containerized with <b>Docker</b>.</li>
+            </ul>
+            <a class="code" href="https://github.com/ayushrathod03/Ecommerce-Management-System" target="_blank" rel="noopener">View code &#8599;</a>
+          </div>
           <div class="dside">
             <div class="stack"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>PostgreSQL</span><span>Redis</span><span>React</span><span>TypeScript</span><span>Docker</span></div>
           </div>
@@ -543,9 +552,8 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="ml backend">
+      <article class="proj rv" data-cat="ml backend">
         <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/real-time-fraud-detection" target="_blank" rel="noopener" aria-label="Real-Time Fraud Detection API on GitHub"></a>
           <span class="idx">04</span>
           <span><span class="ptitle">Real-Time Fraud Detection API</span><span class="ptags"><span class="tag">ML</span><span class="tag">Backend</span></span></span>
           <span class="key"><span>349</span> tx/s</span>
@@ -553,10 +561,13 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Built a fraud-scoring API on the Kaggle ULB dataset (<b>284,807 transactions</b>, 0.172% fraud). Tuned <b>XGBoost</b> for class imbalance, raising precision from <b>0.061 to 0.863</b> at <b>0.837 recall</b> over a class-weighted logistic regression baseline.</li>
-            <li>Served the model through a 4-worker <b>FastAPI</b>/Uvicorn service with SQLite logging, sustaining <b>349 transactions/sec</b> at <b>37.7 ms p95</b> end-to-end on a 4-core laptop.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Built a fraud-scoring API on the Kaggle ULB dataset (<b>284,807 transactions</b>, 0.172% fraud). Tuned <b>XGBoost</b> for class imbalance, raising precision from <b>0.061 to 0.863</b> at <b>0.837 recall</b> over a class-weighted logistic regression baseline.</li>
+              <li>Served the model through a 4-worker <b>FastAPI</b>/Uvicorn service with SQLite logging, sustaining <b>349 transactions/sec</b> at <b>37.7 ms p95</b> end-to-end on a 4-core laptop.</li>
+            </ul>
+            <a class="code" href="https://github.com/ayushrathod03/real-time-fraud-detection" target="_blank" rel="noopener">View code &#8599;</a>
+          </div>
           <div class="dside">
             <div class="metrics">
               <div class="metric"><div class="v">0.863</div><div class="l">Precision (from 0.061)</div></div>
@@ -588,9 +599,8 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="ml">
+      <article class="proj rv" data-cat="ml">
         <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/Institutional-Data-Privacy-Pipeline" target="_blank" rel="noopener" aria-label="Data Privacy &amp; Compliance Analytics Pipeline on GitHub"></a>
           <span class="idx">06</span>
           <span><span class="ptitle">Data Privacy &amp; Compliance Analytics Pipeline</span><span class="ptags"><span class="tag">Data</span></span></span>
           <span class="key"><span>Laplace</span> DP</span>
@@ -598,19 +608,21 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Built a Python <b>ETL</b> engine that sanitizes noisy telemetry with <b>Z-score outlier capping</b> and automated linear interpolation, writing clean tables into a normalized <b>SQLite</b> database.</li>
-            <li>Implemented <b>SHA-256 salted pseudonymization</b> and local <b>Differential Privacy (Laplace mechanism)</b> for IRB compliance, feeding an interactive Tableau executive dashboard.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Built a Python <b>ETL</b> engine that sanitizes noisy telemetry with <b>Z-score outlier capping</b> and automated linear interpolation, writing clean tables into a normalized <b>SQLite</b> database.</li>
+              <li>Implemented <b>SHA-256 salted pseudonymization</b> and local <b>Differential Privacy (Laplace mechanism)</b> for IRB compliance, feeding an interactive Tableau executive dashboard.</li>
+            </ul>
+            <a class="code" href="https://github.com/ayushrathod03/Institutional-Data-Privacy-Pipeline" target="_blank" rel="noopener">View code &#8599;</a>
+          </div>
           <div class="dside">
             <div class="stack"><span>Python</span><span>SQL</span><span>SQLite</span><span>Tableau</span></div>
           </div>
         </div></div></div>
       </article>
 
-      <article class="proj rv has-link" data-cat="backend">
+      <article class="proj rv" data-cat="backend">
         <div class="proj-row">
-          <a class="cover" href="https://github.com/ayushrathod03/Scalable-URL-Shortener" target="_blank" rel="noopener" aria-label="Scalable URL Shortener on GitHub"></a>
           <span class="idx">07</span>
           <span><span class="ptitle">Scalable URL Shortener</span><span class="ptags"><span class="tag">Backend</span><span class="tag play">Playable</span></span></span>
           <span class="key"><span>11</span> tests in CI</span>
@@ -618,10 +630,13 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Built a URL shortening service with <b>Redis cache-aside</b> lookups, <b>Base-62</b> code generation, and async click analytics, backed by <b>PostgreSQL</b>.</li>
-            <li>Added per-IP <b>rate limiting</b>, global exception handling (400 / 404 / 410 / 429), and a <b>GitHub Actions</b> CI pipeline running 11 unit and integration tests.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Built a URL shortening service with <b>Redis cache-aside</b> lookups, <b>Base-62</b> code generation, and async click analytics, backed by <b>PostgreSQL</b>.</li>
+              <li>Added per-IP <b>rate limiting</b>, global exception handling (400 / 404 / 410 / 429), and a <b>GitHub Actions</b> CI pipeline running 11 unit and integration tests.</li>
+            </ul>
+            <a class="code" href="https://github.com/ayushrathod03/Scalable-URL-Shortener" target="_blank" rel="noopener">View code &#8599;</a>
+          </div>
           <div class="dside">
             <div class="stack"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>GitHub Actions</span></div>
           </div>
@@ -793,7 +808,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
   $$('.rv').forEach(el => io.observe(el));
 
   // ---- project accordion ----
-  // the row opens the GitHub repo; the + button shows details
+  // clicking a row (or its + button) shows details; each card has a View code link inside
   $$('.proj').forEach(p => {
     const plus = p.querySelector('.plus');
     const toggle = () => { const open = !p.classList.contains('open'); p.classList.toggle('open', open); plus.setAttribute('aria-expanded', open); plus.setAttribute('aria-label', open ? 'Hide details' : 'Show details'); };
