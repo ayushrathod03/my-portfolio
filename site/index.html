@@ -466,26 +466,29 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
     </div>
 
     <div id="projects">
-      <!-- SIGNPATH: add a View code link under the bullets when the repo is ready -->
+      <!-- SIGNPATH: add a View code link next to Read the paper when the repo is ready -->
       <article class="proj rv" data-cat="ml">
         <div class="proj-row">
           <span class="idx">01</span>
           <span><span class="ptitle">SignPath: Real-Time Sign Language Learning</span><span class="ptags"><span class="tag">ML</span><span class="tag">Research paper</span></span></span>
-          <span class="key"><span>99%</span> letter acc.</span>
+          <span class="key"><span>85.2%</span> unseen signers</span>
           <span class="date">Sep—Dec 2026</span>
           <button class="plus" aria-expanded="false" aria-label="Show details"></button>
         </div>
         <div class="proj-body"><div><div class="detail">
-          <ul>
-            <li>Built <b>SignPath</b>, a real-time sign language learning web app using <b>MediaPipe hand tracking</b>, Python, <b>FastAPI</b>, scikit-learn (<b>KNN, Extra Trees</b>) and JavaScript, trained on Kaggle and Microsoft datasets.</li>
-            <li>Reached <b>99% letter accuracy</b> on held-out dataset images and <b>85.2% top-1</b> (<b>97.4% top-3</b>) word-sign accuracy, with instant letter-by-letter feedback. Documented the results in an <b>IEEE-format research paper</b>.</li>
-          </ul>
+          <div class="dmain">
+            <ul>
+              <li>Built <b>SignPath</b> with SriHarsha Rao Ramaraju (equal contribution), a real-time sign language learning web app using <b>MediaPipe hand tracking</b>, Python, <b>FastAPI</b>, scikit-learn (<b>KNN, Extra Trees</b>) and JavaScript, trained on Kaggle and Microsoft datasets.</li>
+              <li>Reached <b>99% letter accuracy</b> on held-out dataset images and <b>85.2% top-1</b> (<b>97.4% top-3</b>) word-sign accuracy on 11 signers never seen in training, with instant letter-by-letter feedback. Documented the results in an <b>IEEE-format research paper</b>.</li>
+            </ul>
+            <a class="code" href="SignPath_paper.pdf" target="_blank" rel="noopener">Read the paper &#8599;</a>
+          </div>
           <div class="dside">
             <div class="metrics">
-              <div class="metric"><div class="v">99<i>%</i></div><div class="l">Letter accuracy</div></div>
+              <div class="metric"><div class="v">99<i>%</i></div><div class="l">Letter acc. (dataset photos)</div></div>
               <div class="metric"><div class="v">85.2<i>%</i></div><div class="l">Word top-1</div></div>
               <div class="metric"><div class="v">97.4<i>%</i></div><div class="l">Word top-3</div></div>
-              <div class="metric"><div class="v">Live</div><div class="l">Letter feedback</div></div>
+              <div class="metric"><div class="v">11</div><div class="l">Unseen test signers</div></div>
             </div>
             <div class="stack"><span>Python</span><span>MediaPipe</span><span>FastAPI</span><span>scikit-learn</span><span>JavaScript</span></div>
           </div>
