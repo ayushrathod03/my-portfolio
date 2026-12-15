@@ -457,14 +457,40 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
   <section class="block wrap" id="work">
     <div class="sec-head rv">
       <h2>Selected <em class="only-both">work</em><em class="only-b">backend work</em><em class="only-m">ML work</em></h2>
-      <span class="mono" id="count">06 projects</span>
+      <span class="mono" id="count">07 projects</span>
     </div>
 
     <div id="projects">
+      <!-- SIGNPATH: add the GitHub link here when ready (add "has-link" to the class and a cover link like the other cards) -->
+      <article class="proj rv" data-cat="ml">
+        <div class="proj-row">
+          <span class="idx">01</span>
+          <span><span class="ptitle">SignPath: Real-Time Sign Language Learning</span><span class="ptags"><span class="tag">ML</span><span class="tag">Research paper</span></span></span>
+          <span class="key"><span>99%</span> letter acc.</span>
+          <span class="date">Sep—Dec 2026</span>
+          <button class="plus" aria-expanded="false" aria-label="Show details"></button>
+        </div>
+        <div class="proj-body"><div><div class="detail">
+          <ul>
+            <li>Built <b>SignPath</b>, a real-time sign language learning web app using <b>MediaPipe hand tracking</b>, Python, <b>FastAPI</b>, scikit-learn (<b>KNN, Extra Trees</b>) and JavaScript, trained on Kaggle and Microsoft datasets.</li>
+            <li>Reached <b>99% letter accuracy</b> on held-out dataset images and <b>85.2% top-1</b> (<b>97.4% top-3</b>) word-sign accuracy, with instant letter-by-letter feedback. Documented the results in an <b>IEEE-format research paper</b>.</li>
+          </ul>
+          <div class="dside">
+            <div class="metrics">
+              <div class="metric"><div class="v">99<i>%</i></div><div class="l">Letter accuracy</div></div>
+              <div class="metric"><div class="v">85.2<i>%</i></div><div class="l">Word top-1</div></div>
+              <div class="metric"><div class="v">97.4<i>%</i></div><div class="l">Word top-3</div></div>
+              <div class="metric"><div class="v">Live</div><div class="l">Letter feedback</div></div>
+            </div>
+            <div class="stack"><span>Python</span><span>MediaPipe</span><span>FastAPI</span><span>scikit-learn</span><span>JavaScript</span></div>
+          </div>
+        </div></div></div>
+      </article>
+
       <article class="proj rv has-link" data-cat="ml">
         <div class="proj-row">
           <a class="cover" href="https://github.com/ayushrathod03/rag-doc-QA" target="_blank" rel="noopener" aria-label="Grounded RAG Document Q&amp;A on GitHub"></a>
-          <span class="idx">01</span>
+          <span class="idx">02</span>
           <span><span class="ptitle">Grounded RAG Document Q&amp;A</span><span class="ptags"><span class="tag">ML</span><span class="tag">Live demo</span></span></span>
           <span class="key"><span>60%</span> hit@4</span>
           <span class="date">Oct—Nov 2026</span>
@@ -491,7 +517,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
       <article class="proj rv has-link" data-cat="backend">
         <div class="proj-row">
           <a class="cover" href="https://github.com/ayushrathod03/Ecommerce-Management-System" target="_blank" rel="noopener" aria-label="High-Concurrency E-Commerce &amp; Flash-Sale Engine on GitHub"></a>
-          <span class="idx">02</span>
+          <span class="idx">03</span>
           <span><span class="ptitle">High-Concurrency E-Commerce &amp; Flash-Sale Engine</span><span class="ptags"><span class="tag">Full-stack</span><span class="tag play">Playable</span></span></span>
           <span class="key"><span>Redis</span> locks</span>
           <span class="date">Aug—Oct 2026</span>
@@ -520,7 +546,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
       <article class="proj rv has-link" data-cat="ml backend">
         <div class="proj-row">
           <a class="cover" href="https://github.com/ayushrathod03/real-time-fraud-detection" target="_blank" rel="noopener" aria-label="Real-Time Fraud Detection API on GitHub"></a>
-          <span class="idx">03</span>
+          <span class="idx">04</span>
           <span><span class="ptitle">Real-Time Fraud Detection API</span><span class="ptags"><span class="tag">ML</span><span class="tag">Backend</span></span></span>
           <span class="key"><span>349</span> tx/s</span>
           <span class="date">Jul—Aug 2026</span>
@@ -545,7 +571,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
 
       <article class="proj rv" data-cat="backend">
         <div class="proj-row">
-          <span class="idx">04</span>
+          <span class="idx">05</span>
           <span><span class="ptitle">Real-Time Chat &amp; Collaboration Platform</span><span class="ptags"><span class="tag">Full-stack</span></span></span>
           <span class="key"><span>STOMP</span> + Pub/Sub</span>
           <span class="date">Jun—Aug 2026</span>
@@ -565,7 +591,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
       <article class="proj rv has-link" data-cat="ml">
         <div class="proj-row">
           <a class="cover" href="https://github.com/ayushrathod03/Institutional-Data-Privacy-Pipeline" target="_blank" rel="noopener" aria-label="Data Privacy &amp; Compliance Analytics Pipeline on GitHub"></a>
-          <span class="idx">05</span>
+          <span class="idx">06</span>
           <span><span class="ptitle">Data Privacy &amp; Compliance Analytics Pipeline</span><span class="ptags"><span class="tag">Data</span></span></span>
           <span class="key"><span>Laplace</span> DP</span>
           <span class="date">May—Jun 2026</span>
@@ -585,7 +611,7 @@ html[data-track="backend"] .chips span[data-t="b"],html[data-track="ml"] .chips 
       <article class="proj rv has-link" data-cat="backend">
         <div class="proj-row">
           <a class="cover" href="https://github.com/ayushrathod03/Scalable-URL-Shortener" target="_blank" rel="noopener" aria-label="Scalable URL Shortener on GitHub"></a>
-          <span class="idx">06</span>
+          <span class="idx">07</span>
           <span><span class="ptitle">Scalable URL Shortener</span><span class="ptags"><span class="tag">Backend</span><span class="tag play">Playable</span></span></span>
           <span class="key"><span>11</span> tests in CI</span>
           <span class="date">Apr 2026</span>
